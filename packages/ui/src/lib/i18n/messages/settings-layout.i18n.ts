@@ -454,6 +454,7 @@ export const settingsLayoutI18n = {
     'settings.layout.chat.section.formatting': 'Форматирование',
     'settings.layout.chat.section.sending': 'Отправка',
     'settings.layout.chat.section.draftsAndHistory': 'Черновики и история',
+    'settings.layout.chat.section.agentSwitching': 'Переключение агента',
     'settings.layout.sessions.helperModels.title': 'Другие модели',
     'settings.layout.sessions.sidebar.title': 'Боковая панель',
     'settings.layout.sessions.retention.target': 'Применяется к',

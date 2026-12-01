@@ -180,4 +180,16 @@ export const diffReviewedI18n = {
     'walkthrough.action.collapseAllSteps': 'כווץ את כל השלבים',
     'walkthrough.action.expandAllSteps': 'הרחב את כל השלבים',
   },
+  ru: {
+    'diffView.reviewed.unreviewedOnly': 'Только непросмотренные файлы',
+    'diffView.reviewed.allReviewed': 'Все файлы просмотрены',
+    'diffView.actions.markReviewed': 'Отметить как просмотренное',
+    'diffView.actions.unmarkReviewed': 'Снять отметку «просмотрено»',
+    'diffView.reviewed.label': 'Просмотрено',
+    'diffView.reviewed.progress': '{reviewed}/{total} просмотрено',
+    'walkthrough.stop.collapseAria': 'Свернуть шаг: {title}',
+    'walkthrough.stop.expandAria': 'Развернуть шаг: {title}',
+    'walkthrough.action.collapseAllSteps': 'Свернуть все шаги',
+    'walkthrough.action.expandAllSteps': 'Развернуть все шаги',
+  },
 } as const;
