@@ -8,11 +8,8 @@ const locales = ['de', 'fr', 'nl', 'es', 'ja', 'pt-BR', 'uk', 'ko', 'pl', 'zh-CN
 const SAME_WORD_KEYS = new Set([
   'chat.workStatus.section.workflows',
   'contextPanel.mode.workflows',
-  'workflows.panel.view.agents',
-  'workflows.panel.view.log',
   'workflows.panel.view.script',
   'workflows.panel.agent.prompt',
-  'workflows.panel.script.args',
   'workflows.panel.summary.agents',
   'workflows.panel.summary.tokens',
   'workflows.panel.answer.raw',
