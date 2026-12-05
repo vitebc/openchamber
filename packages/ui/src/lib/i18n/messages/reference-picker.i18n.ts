@@ -2597,6 +2597,7 @@ export const referencePickerI18n = {
     'references.picker.filter.labels.search': 'Поиск меток',
     'references.picker.search.advancedHint': 'Квалификаторы GitHub: is: label: author:',
     'references.picker.filter.labels.failed': 'Не удалось загрузить метки',
+    'references.picker.filter.labels.limit': 'Не более {count} меток',
     'references.picker.filter.group.priority': 'Приоритет',
     'references.picker.filter.tracker.state.open': 'Открытые',
     'references.picker.filter.tracker.state.all': 'Все',

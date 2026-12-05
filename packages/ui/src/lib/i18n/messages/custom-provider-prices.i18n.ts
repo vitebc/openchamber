@@ -134,4 +134,13 @@ export const customProviderPricesI18n = {
     'settings.providers.page.custom.models.cacheWritePrice': 'מחיר כתיבה למטמון',
     'settings.providers.page.custom.error.price': 'יש להזין מספר 0 ומעלה',
   },
+  ru: {
+    'settings.providers.page.custom.models.prices': 'Цены за 1 млн токенов (USD)',
+    'settings.providers.page.custom.models.pricesInfo': 'Используются для стоимости сессий и в выборе модели. Оставьте все четыре поля пустыми, чтобы сохранить цену из значений по умолчанию модели, если она задана.',
+    'settings.providers.page.custom.models.inputPrice': 'Цена ввода',
+    'settings.providers.page.custom.models.outputPrice': 'Цена вывода',
+    'settings.providers.page.custom.models.cacheReadPrice': 'Цена чтения из кеша',
+    'settings.providers.page.custom.models.cacheWritePrice': 'Цена записи в кеш',
+    'settings.providers.page.custom.error.price': 'Введите число не меньше 0',
+  },
 };

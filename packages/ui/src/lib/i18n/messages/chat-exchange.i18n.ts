@@ -242,6 +242,8 @@ export const chatExchangeI18n = {
   },
   ru: {
     'chat.exchange.earlier': 'Предыдущих ответов: {count}',
+    'chat.exchange.hiddenSteps': 'Свёрнуто: {count}',
+    'chat.exchange.worked': 'Выполнено',
     'chat.exchange.noAnswer': 'Без ответа',
     'chat.exchange.unread': 'не прочитано',
     'chat.exchange.wake': 'Фоновое событие',

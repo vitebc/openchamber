@@ -6547,7 +6547,6 @@ export const integrationsCatalogI18n = {
     'integrationsCatalog.requires.prefix': 'Первый запуск может занять некоторое время.',
     'integrationsCatalog.install.success': '{name} установлен для всех ваших проектов',
     'integrationsCatalog.install.failed': 'Не удалось установить {name}',
-    'integrationsCatalog.connect.failed': 'Не удалось подключить {name}',
     'integrationsCatalog.uninstall.title': 'Удалить {name}?',
     'integrationsCatalog.uninstall.description': 'Удаляет {name} из конфигурации OpenCode. Ваша учётная запись в сервисе остаётся без изменений.',
     'integrationsCatalog.uninstall.confirm': 'Удалить',
