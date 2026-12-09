@@ -59,4 +59,8 @@ export const projectRepositoryI18n = {
     'settings.projects.repository.sharedTitle': "משותף עם עותקים אחרים",
     'settings.projects.repository.shared': "ההערות, המשימות, התוכניות, הזיכרון, הגדרות הפרויקט ומשתני הסביבה כאן משותפים עם {projects}: אלה עותקי עבודה של אותו מאגר.",
   },
+  ru: {
+    'settings.projects.repository.sharedTitle': 'Общее с другими копиями',
+    'settings.projects.repository.shared': 'Заметки, задачи, планы, память, настройка проекта и переменные окружения здесь общие с {projects}: это копии одного репозитория.',
+  },
 };

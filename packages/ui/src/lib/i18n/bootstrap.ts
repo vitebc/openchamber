@@ -353,6 +353,8 @@ const RU_MESSAGES: BootstrapMessages = {
   startingDevServer: (hostLabel) => `Запуск dev-сервера webview (${hostLabel})...`,
   waitingDevServer: (hostLabel, attempt) => `Ожидание dev-сервера webview (${hostLabel})... попытка ${attempt}`,
   loadingData: (providersText, agentsText) => `Загрузка данных (${providersText}, ${agentsText})…`,
+  startupLoadFailed: 'OpenChamber не загрузился',
+  reload: 'Перезагрузить',
 };
 
 export const getBootstrapMessages = (locale: Locale): BootstrapMessages => {

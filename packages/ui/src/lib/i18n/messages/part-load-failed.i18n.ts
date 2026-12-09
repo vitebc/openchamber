@@ -75,4 +75,9 @@ export const partLoadFailedI18n = {
     'partLoadFailed.description': 'שמרו את העבודה ואז טענו מחדש.',
     'partLoadFailed.reload': 'טען מחדש',
   },
+  ru: {
+    'partLoadFailed.title': 'Не удалось загрузить часть OpenChamber',
+    'partLoadFailed.description': 'Сохраните работу, затем перезагрузите.',
+    'partLoadFailed.reload': 'Перезагрузить',
+  },
 };
