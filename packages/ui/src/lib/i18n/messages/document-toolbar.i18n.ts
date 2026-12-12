@@ -120,6 +120,22 @@ export const documentToolbarI18n = {
     'documentToolbar.wrapLines': '自動換行',
     'documentToolbar.autoSave': '自動儲存',
   },
+  it: {
+    'documentToolbar.moreActions': 'Altre azioni',
+    'documentToolbar.preview': 'Anteprima',
+    'documentToolbar.tableView': 'Vista tabella',
+    'documentToolbar.treeView': 'Vista albero',
+    'documentToolbar.wrapLines': 'Testo a capo',
+    'documentToolbar.autoSave': 'Salvataggio automatico',
+  },
+  gl: {
+    "documentToolbar.moreActions": "Máis accións",
+    "documentToolbar.preview": "Vista previa",
+    "documentToolbar.tableView": "Vista de táboa",
+    "documentToolbar.treeView": "Vista de árbore",
+    "documentToolbar.wrapLines": "Axustar as liñas",
+    "documentToolbar.autoSave": "Gardado automático",
+  },
   ru: {
     'documentToolbar.moreActions': 'Дополнительные действия',
     'documentToolbar.preview': 'Предпросмотр',

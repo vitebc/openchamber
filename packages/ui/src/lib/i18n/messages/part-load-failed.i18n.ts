@@ -75,6 +75,16 @@ export const partLoadFailedI18n = {
     'partLoadFailed.description': 'שמרו את העבודה ואז טענו מחדש.',
     'partLoadFailed.reload': 'טען מחדש',
   },
+  it: {
+    'partLoadFailed.title': "Una parte di OpenChamber non è stata caricata",
+    'partLoadFailed.description': "Salva il tuo lavoro, poi ricarica.",
+    'partLoadFailed.reload': "Ricarica",
+  },
+  gl: {
+    "partLoadFailed.title": "Unha parte de OpenChamber non se cargou",
+    "partLoadFailed.description": "Garda o teu traballo e despois recarga.",
+    "partLoadFailed.reload": "Recargar",
+  },
   ru: {
     'partLoadFailed.title': 'Не удалось загрузить часть OpenChamber',
     'partLoadFailed.description': 'Сохраните работу, затем перезагрузите.',

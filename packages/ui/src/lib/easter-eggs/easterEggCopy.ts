@@ -22,6 +22,8 @@ const LOADERS = {
   tr: () => import('./copy/tr'),
   ar: () => import('./copy/ar'),
   he: () => import('./copy/he'),
+  it: () => import('./copy/it'),
+  gl: () => import('./copy/gl'),
 };
 
 type CopyLocale = keyof typeof LOADERS;

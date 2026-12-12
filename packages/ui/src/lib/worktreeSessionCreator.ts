@@ -29,6 +29,8 @@ import { resolveCreatedWorktreeStartDirectory } from '@/lib/worktrees/worktreeSt
 import { projectPathForCheckoutFolder } from '@/lib/worktrees/worktreePaths';
 import { normalizePath } from '@/lib/pathNormalization';
 import { resolveProjectForDirectory } from '@/lib/projectResolution';
+import { nodeIdOfLocation } from '@/lib/locations/location';
+import { createProjectIdFromPath } from '@/lib/projectId';
 
 const translateToast = (key: I18nKey, params?: I18nParams): string =>
   formatMessage(useI18nStore.getState().dictionary, key, params);
@@ -104,6 +106,14 @@ export const createQuickWorktree = async (
 
 let isCreatingWorktreeSession = false;
 
+const isGitRepository = async (directory: string): Promise<boolean> => {
+  if (await checkIsGitRepository(directory).catch(() => false)) return true;
+  toast.error('Not a Git repository', {
+    description: 'Worktrees can only be created in Git repositories.',
+  });
+  return false;
+};
+
 
 
 const initializeSessionForWorktree = (sessionId: string, startDirectory: string, metadata: {
@@ -149,6 +159,7 @@ const rollBackCancelledDraftWorktree = (
 const createInstantWorktreeDraft = async (options?: {
   initialPrompt?: string;
   title?: string;
+  project?: ProjectRef;
 }): Promise<string | null> => {
   const currentDraft = useSessionUIStore.getState().newSessionDraft;
   if (currentDraft.open && currentDraft.target === 'chat') {
@@ -159,7 +170,7 @@ const createInstantWorktreeDraft = async (options?: {
     return null;
   }
 
-  const activeProject = useProjectsStore.getState().getActiveProject();
+  const activeProject = options?.project ?? useProjectsStore.getState().getActiveProject();
   if (!activeProject?.path) {
     toast.error(translateToast('session.newWorktree.error.noActiveProject'), {
       description: translateToast('sessions.scheduledTasks.dialog.error.chooseProjectFirst'),
@@ -167,16 +178,8 @@ const createInstantWorktreeDraft = async (options?: {
     return null;
   }
 
-  const projectDirectory = activeProject.path;
-
-  let isGitRepo = false;
-  try {
-    isGitRepo = await checkIsGitRepository(projectDirectory);
-  } catch {
-    // Ignore errors, treat as not a git repo
-  }
-
-  if (!isGitRepo) {
+  const onMachine = nodeIdOfLocation(activeProject.path) !== null;
+  if (!onMachine && !await isGitRepository(activeProject.path)) {
     toast.error(translateToast('gitView.empty.notGitRepository'), {
       description: translateToast('rightSidebar.contextNotesTodo.toast.worktreeRequiresGitRepo'),
     });
@@ -186,15 +189,16 @@ const createInstantWorktreeDraft = async (options?: {
   isCreatingWorktreeSession = true;
 
   try {
-    const projectRef: ProjectRef = { id: activeProject.id, path: projectDirectory };
+    const projectRef: ProjectRef = { id: activeProject.id, path: activeProject.path };
     const previousDraft = useSessionUIStore.getState().newSessionDraft;
     const pendingRequestId = createPendingDraftWorktreeRequest();
+    const startDirectory = options?.project ? projectRef.path : previousDraft.directoryOverride ?? projectRef.path;
 
     const sessionStore = useSessionUIStore.getState();
     if (previousDraft.open) {
       sessionStore.overrideNewSessionDraftTarget({
         projectId: projectRef.id,
-        directoryOverride: previousDraft.directoryOverride ?? projectRef.path,
+        directoryOverride: startDirectory,
         pendingWorktreeRequestId: pendingRequestId,
         preserveDirectoryOverride: true,
         title: options?.title,
@@ -209,6 +213,11 @@ const createInstantWorktreeDraft = async (options?: {
         title: options?.title,
         initialPrompt: options?.initialPrompt,
       });
+    }
+
+    if (onMachine && !await isGitRepository(projectRef.path)) {
+      rollBackCancelledDraftWorktree(pendingRequestId, previousDraft);
+      return null;
     }
 
     const preferredName = generateBranchName();
@@ -249,11 +258,11 @@ const createInstantWorktreeDraft = async (options?: {
   }
 };
 
-export async function createWorktreeSession(): Promise<string | null> {
-  return createInstantWorktreeDraft();
+export async function createWorktreeSession(project: ProjectRef | null): Promise<string | null> {
+  return createInstantWorktreeDraft(project ? { project } : undefined);
 }
 
-export async function createWorktreeDraft(options?: { initialPrompt?: string; title?: string }): Promise<string | null> {
+export async function createWorktreeDraft(options?: { initialPrompt?: string; title?: string; project?: ProjectRef }): Promise<string | null> {
   return createInstantWorktreeDraft(options);
 }
 
@@ -288,7 +297,9 @@ export async function createWorktreeSessionForNewBranch(
 
     const kind = options?.kind ?? 'standard';
 
-    const projectRef = resolveProjectRef(projectDirectory);
+    const projectRef = nodeIdOfLocation(projectDirectory)
+      ? { id: createProjectIdFromPath(projectDirectory), path: projectDirectory }
+      : resolveProjectRef(projectDirectory);
     if (!projectRef) {
       throw new Error(translateToast('session.newWorktree.error.projectNotRegistered'));
     }

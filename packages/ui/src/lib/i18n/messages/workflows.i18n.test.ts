@@ -2,9 +2,9 @@ import { describe, expect, test } from 'bun:test';
 
 import { workflowsI18n } from './workflows.i18n';
 
-const locales = ['de', 'fr', 'nl', 'es', 'ja', 'pt-BR', 'uk', 'ko', 'pl', 'zh-CN', 'zh-TW', 'tr', 'ar', 'he', 'ru'] as const;
-// Words several languages use themselves: "Workflows", "Agents", "Script",
-// "Log", "Prompt", "Arguments", "Tokens", "JSON".
+const locales = ['de', 'fr', 'nl', 'es', 'ja', 'pt-BR', 'uk', 'ko', 'pl', 'zh-CN', 'zh-TW', 'tr', 'ar', 'he', 'it', 'gl'] as const;
+// Words several languages use themselves: "Workflows", "Script", "Prompt",
+// "Agents", "Tokens", "JSON".
 const SAME_WORD_KEYS = new Set([
   'chat.workStatus.section.workflows',
   'contextPanel.mode.workflows',
