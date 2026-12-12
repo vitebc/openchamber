@@ -119,4 +119,11 @@ export const machineUsageI18n = {
     "settings.usage.page.state.setUpOnMachine": "Configúrao en OpenChamber en {machine}.",
     "header.services.lastKnown": "Últimos datos coñecidos",
   },
+  ru: {
+    'settings.machineUnavailable.outdated.usageDescription': 'На ней работает более старая версия OpenChamber, которая не умеет делиться данными об использовании. Обновите OpenChamber на {machine} и повторите попытку.',
+    'settings.machineUnavailable.forbidden.usageDescription': 'Её политика или настройки доступа не позволяют этому компьютеру читать данные об использовании. Разрешите это на {machine} или добавьте машину заново и повторите попытку.',
+    'settings.usage.sidebar.machinePickerHint': 'Показано использование на {machine}. Нажмите, чтобы сменить машину.',
+    'settings.usage.page.state.setUpOnMachine': 'Настройте это в OpenChamber на {machine}.',
+    'header.services.lastKnown': 'Последние известные данные',
+  },
 } as const;

@@ -137,6 +137,10 @@ export const sessionReferencesI18n = {
     "chat.sessionReference.unavailable": "Esa sesión ou mensaxe non está neste servidor ou non se puido ler. A ligazón queda como texto.",
   },
   ru: {
+    'sessions.sidebar.session.menu.copySessionLink': 'Копировать ссылку на сессию',
+    'sessions.sidebar.session.copySessionLink.success': 'Ссылка на сессию скопирована',
+    'sessions.sidebar.session.copySessionLink.error': 'Не удалось скопировать ссылку на сессию',
+    'commandPalette.item.copySessionLink': 'Копировать ссылку на сессию',
     'chat.fileMentionAutocomplete.sessionArchived': 'в архиве',
     'chat.sessionReference.unavailable': 'Этой сессии или сообщения нет на этом сервере, или их не удалось прочитать. Ссылка остаётся текстом.',
   },

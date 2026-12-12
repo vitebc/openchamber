@@ -307,6 +307,11 @@ export const connectionUnavailableI18n = {
     "connection.unavailable.logsCopyFailed": "Non se puideron copiar os rexistros",
   },
   ru: {
+    'connection.unavailable.keepWriting': 'Вы можете продолжать читать и писать.',
+    'connection.unavailable.options': 'Параметры подключения',
+    'connection.unavailable.reconnectToSend': 'Переподключитесь, чтобы отправить',
+    'connection.unavailable.reconnectToStop': 'Переподключитесь, чтобы остановить',
+    'connection.unavailable.reconnectToSubmit': 'Переподключитесь, чтобы отправить ответ',
     'connection.unavailable.server.title': 'OpenChamber не отвечает',
     'connection.unavailable.server.localDescription': 'Сервер OpenChamber на этом компьютере перестал отвечать. Перезапуск OpenChamber запустит его снова.',
     'connection.unavailable.server.remoteDescription': 'Сервер OpenChamber, к которому подключается это окно, не отвечает. Проверьте, что он запущен и доступен отсюда.',

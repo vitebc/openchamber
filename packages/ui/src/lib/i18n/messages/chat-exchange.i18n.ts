@@ -321,5 +321,7 @@ export const chatExchangeI18n = {
     'chat.exchange.commandStopped': 'Фоновая команда остановлена',
     'chat.activityGroup.step': '{count} шаг',
     'chat.activityGroup.steps': '{count} шагов',
+    'chat.activityGroup.showEarlier': 'Показать {count} ранее',
+    'chat.activityGroup.showLess': 'Показать меньше',
   },
 };

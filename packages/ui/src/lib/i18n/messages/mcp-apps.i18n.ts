@@ -170,4 +170,14 @@ export const mcpAppsI18n = {
     'chat.mcpApp.shownLarger': 'Amosada nunha xanela máis grande',
     'chat.mcpApp.messageAdded': 'Engadiuse texto da app de {server} á túa mensaxe',
   },
+  ru: {
+    'chat.mcpApp.title': 'Приложение {server}',
+    'chat.mcpApp.loading': 'Загрузка приложения {server}',
+    'chat.mcpApp.failed': 'Не удалось загрузить приложение {server}.',
+    'chat.mcpApp.unsupported': 'Сервер не отправил HTML-страницу для этого приложения.',
+    'chat.mcpApp.retry': 'Повторить',
+    'chat.mcpApp.fullscreen': 'Открыть крупнее',
+    'chat.mcpApp.shownLarger': 'Показано в большем окне',
+    'chat.mcpApp.messageAdded': 'Текст из приложения {server} добавлен в ваше сообщение',
+  },
 };

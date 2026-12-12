@@ -430,6 +430,7 @@ export const snippetsI18n = {
     'snippets.field.scopeAria': 'Область действия сниппета',
     'snippets.name.taken': 'Имя «#{name}» уже занято другим сниппетом.',
     'snippets.name.invalid': 'Имя должно начинаться с буквы или цифры и содержать только буквы, цифры, дефисы и знаки подчёркивания.',
+    'snippets.name.savedAs': 'Сохранится как {name}',
     'snippets.toast.saved': '«#{name}» сохранён.',
     'snippets.quickCreate.action': 'Сохранить как сниппет',
     'snippets.quickCreate.titleNew': 'Новый сниппет',

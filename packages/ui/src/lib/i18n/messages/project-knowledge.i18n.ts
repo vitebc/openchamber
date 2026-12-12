@@ -721,6 +721,7 @@ export const projectKnowledgeI18n = {
     'rightSidebar.contextNotesTodo.notes.actions.back': 'Назад к заметкам',
     'rightSidebar.contextNotesTodo.memory.actions.back': 'Назад к памяти',
     'rightSidebar.contextNotesTodo.notes.editorLabel': 'Текст заметки',
+    'rightSidebar.contextNotesTodo.pin.copy': 'Добавить копию в эту сессию',
     'rightSidebar.contextNotesTodo.pin.attach': 'Добавить в контекст этой сессии',
     'rightSidebar.contextNotesTodo.pin.detach': 'Убрать из контекста этой сессии',
     'rightSidebar.contextNotesTodo.pin.attached': 'В контексте сессии',

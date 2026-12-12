@@ -698,6 +698,7 @@ export const receivedPagesI18n = {
     "contextRail.surface.pages.description": "Páxinas que compartiches e agardan resposta, e páxinas compartidas contigo",
   },
   ru: {
+    'chat.sharedPage.list.waitingCount': 'Ждут вашего ответа: {count}',
     'chat.sharedPage.chip.label': 'Общая страница · {host}',
     'chat.sharedPage.chip.loading': 'Чтение ссылки',
     'chat.sharedPage.chip.failed': 'Не удалось прочитать эту ссылку.',
@@ -726,6 +727,7 @@ export const receivedPagesI18n = {
     'chat.sharedPage.panel.loading': 'Загрузка страницы',
     'chat.sharedPage.panel.loadFailed': 'Не удалось загрузить страницу.',
     'chat.sharedPage.panel.addToChat': 'Добавить в чат',
+    'chat.sharedPage.panel.moreActions': 'Другие действия',
     'chat.sharedPage.confirm.title': 'Отправить этот ответ?',
     'chat.sharedPage.confirm.send': 'Отправить',
     'chat.sharedPage.confirm.cancel': 'Отмена',

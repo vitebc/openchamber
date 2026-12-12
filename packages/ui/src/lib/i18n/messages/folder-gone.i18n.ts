@@ -169,4 +169,14 @@ export const folderGoneI18n = {
     "chat.folderMissing.textOnMachine": "O cartafol {name} xa non existe en {machine}",
     "chat.folderMissing.moveToCheckout": "Mover ao checkout principal",
   },
+  ru: {
+    'chat.container.readOnlyFolderMissingBannerOnMachine': 'Папки «{name}» этой сессии больше нет на {machine}, поэтому сессия открывается только для чтения.',
+    'sessions.folderGone.mark': 'Папки больше нет',
+    'sessions.folderGone.markOnMachine': 'Папки больше нет на {machine}',
+    'sessions.folderGone.panelTitle': 'Папки этой сессии больше нет',
+    'sessions.folderGone.panelBody': 'Папка «{name}» удалена. Разговор остаётся доступным для чтения; файлам, Git, терминалу и предпросмотрам нужна папка.',
+    'sessions.folderGone.panelBodyOnMachine': 'Папка «{name}» удалена на {machine}. Разговор остаётся доступным для чтения; файлам, Git, терминалу и предпросмотрам нужна папка.',
+    'chat.folderMissing.textOnMachine': 'Папки «{name}» больше нет на {machine}',
+    'chat.folderMissing.moveToCheckout': 'Переместить в основной checkout',
+  },
 };

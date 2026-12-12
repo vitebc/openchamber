@@ -67,4 +67,8 @@ export const usageAccountSourceI18n = {
     "chat.workStatus.usageSource.readFrom": "Datos de {source}.",
     "chat.workStatus.usageSource.unknownAccount": "Datos de {source}. Conta descoñecida.",
   },
+  ru: {
+    'chat.workStatus.usageSource.readFrom': 'Данные из {source}.',
+    'chat.workStatus.usageSource.unknownAccount': 'Данные из {source}. Аккаунт неизвестен.',
+  },
 };

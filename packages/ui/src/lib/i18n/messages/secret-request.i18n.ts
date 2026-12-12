@@ -613,6 +613,7 @@ export const secretRequestI18n = {
     "settings.openchamber.tools.field.agentSecretToolSummary": "Permite que os axentes che pidan unha chave de API, un token ou un contrasinal nunha tarxeta privada do chat. O valor queda fóra da conversa.",
   },
   ru: {
+    'chat.secretRequest.onMachine': 'Ответьте на эту карточку в окне OpenChamber на машине, где работает эта сессия.',
     'chat.secretRequest.inputLabel': 'Значение секрета',
     'chat.secretRequest.showSecret': 'Показать секрет',
     'chat.secretRequest.hideSecret': 'Скрыть секрет',

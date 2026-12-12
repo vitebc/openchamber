@@ -186,4 +186,15 @@ export const workStatusAccountsI18n = {
     "chat.workStatus.usageAccounts.stale": "Desactualizado",
     "chat.workStatus.usageAccounts.sampledAt": "Última consulta correcta: {time}",
   },
+  ru: {
+    'chat.workStatus.usageAccounts.toggle': 'Показать все аккаунты',
+    'chat.workStatus.usageAccounts.expired': 'Срок действия входа истёк.',
+    'chat.workStatus.usageAccounts.reconnect': 'Подключиться снова в разделе «Провайдеры»',
+    'chat.workStatus.usageAccounts.cooldown': 'Провайдер ограничил частоту запросов. Повторите попытку через {time}.',
+    'chat.workStatus.usageAccounts.rateLimited': 'Провайдер ограничил частоту запросов.',
+    'chat.workStatus.usageAccounts.missing': 'Нет сохранённых данных входа для чтения использования.',
+    'chat.workStatus.usageAccounts.refreshError': 'Не удалось обновить данные об использовании.',
+    'chat.workStatus.usageAccounts.stale': 'Устарело',
+    'chat.workStatus.usageAccounts.sampledAt': 'Последнее успешное чтение: {time}',
+  },
 };

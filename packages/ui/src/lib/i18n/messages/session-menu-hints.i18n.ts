@@ -596,6 +596,7 @@ export const sessionMenuHintsI18n = {
     "sessions.sidebar.session.menu.openInRunOverviewTarget": "Resumo da execución",
   },
   ru: {
+    'sessions.sidebar.session.menuHint.copySessionLink': 'Копирует ссылку, которая открывает эту сессию в OpenChamber. Вставьте её в сообщение, чтобы упомянуть сессию.',
     'sessions.sidebar.session.menuHint.rename': 'Меняет название в боковой панели и во вкладках.',
     'sessions.sidebar.session.menuHint.aiRename': 'Ваша Small Model прочитает разговор и предложит название.',
     'sessions.sidebar.session.menuHint.copyId': 'Копирует ID, который OpenCode использует для этой сессии. Пригодится для CLI или сообщения об ошибке.',
