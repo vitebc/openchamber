@@ -773,6 +773,7 @@ export const pluginPanelI18n = {
     'contextRail.surface.plugin': 'Панель',
     'contextRail.surface.plugin.description': 'Установленная панель',
     'contextPanel.plugin.loadFailed': 'Не удалось загрузить эту панель.',
+    'contextPanel.plugin.tookKeyboard': 'Это расширение закрыто, потому что оно попыталось перехватить ввод с клавиатуры.',
     'contextPanel.plugin.actionFailed': '{name}: не удалось выполнить «{action}».',
     'contextPanel.plugin.toast.copy': 'Копировать',
     'contextPanel.plugin.toast.copied': 'Скопировано',

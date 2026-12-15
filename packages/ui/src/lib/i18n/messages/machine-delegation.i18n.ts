@@ -257,7 +257,6 @@ export const machineDelegationI18n = {
   },
   ru: {
     'chat.dispatchedSession.onMachine': 'на {machine}',
-    'chat.dispatchedSession.onThisComputer': 'на этом компьютере',
     'chat.dispatchedSession.autoChoseMachine': 'Наименее загруженная машина: {machine}',
     'chat.dispatchedSession.autoChoseThisComputer': 'Наименее загруженная машина: этот компьютер',
     'sessions.sidebar.session.fromHub': 'Запущена из {hub}. Её ответы отправляются агенту там.',

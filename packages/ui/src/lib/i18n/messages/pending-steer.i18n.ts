@@ -170,4 +170,14 @@ export const pendingSteerI18n = {
     'chat.pendingSteer.toast.queueFailed': '無法將訊息加入佇列。其文字已放回輸入框。',
     'chat.pendingSteer.toast.outcomeUnknown': "無法確認代理是否已收到這則訊息。訊息內容已放回輸入框：再次傳送前請先查看對話。",
   },
+  ru: {
+    'chat.pendingSteer.action.edit': 'Редактировать',
+    'chat.pendingSteer.action.sendAfterReply': 'Отправить после текущего ответа',
+    'chat.pendingSteer.action.delete': 'Удалить',
+    'chat.pendingSteer.toast.alreadyDelivered': 'Агент уже получил это сообщение',
+    'chat.pendingSteer.toast.withdrawFailed': 'Не удалось отозвать сообщение',
+    'chat.pendingSteer.toast.queueUnavailable': 'Не удалось поставить сообщение в очередь: для этой сессии ещё не выбрана модель',
+    'chat.pendingSteer.toast.queueFailed': 'Не удалось добавить сообщение в очередь. Его текст возвращён в поле ввода.',
+    'chat.pendingSteer.toast.outcomeUnknown': 'Не удалось подтвердить, получил ли агент сообщение. Его текст возвращён в поле ввода: проверьте чат, прежде чем отправить его снова.',
+  },
 };
