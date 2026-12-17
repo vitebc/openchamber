@@ -613,6 +613,8 @@ export const machinesInWindowI18n = {
     "contextPanel.plugin.machineLinkRefused": "OpenChamber só abre sitios web públicos para unha extensión doutra máquina.",
   },
   ru: {
+    'machines.extension.chatAccess': 'Разрешить {extension} добавлять элементы и текст в чаты на {machine}, использовать модели этой машины и начинать там чаты, в том числе в новом ворктрее?',
+    'sessions.sidebar.header.displayMode.showOtherMachines': 'Показывать другие машины',
     'settings.providers.endpoint.replace': 'Заменить подключение',
     'settings.providers.endpoint.interrupted': 'Адрес не изменился. Возможно, некоторые аккаунты были удалены. Откройте форму заново, чтобы повторить, или подключите аккаунты, которые вам ещё нужны.',
     'settings.providers.endpoint.warning': 'Введите ключ для нового адреса. Замена этого подключения удалит сохранённые аккаунты и заголовки.',
@@ -620,6 +622,7 @@ export const machinesInWindowI18n = {
     'settings.providers.endpoint.copy': 'Сохранить как нового провайдера',
     'settings.providers.page.auth.oauth.onMachine': 'Завершите вход в браузере на выбранной машине. Если провайдер предлагает API-ключ, вместо этого можно использовать его здесь.',
     'sessions.sidebar.group.machine': 'Машина',
+    'sessions.sidebar.header.displayMode.splitByComputer': 'Разделить по машинам',
     'sessions.sidebar.group.machineNamed': 'Машина: {machine}',
     'sessions.sidebar.grouping.machineUnnamed': 'Машина без названия',
     'settings.machines.addProject': 'Добавить проект на {machine}',
@@ -643,5 +646,6 @@ export const machinesInWindowI18n = {
     'settings.machines.previewDomain': 'Домен предпросмотра',
     'settings.machines.previewDomainFormat': 'Введите отдельный HTTPS-домен без пути.',
     'contextPanel.browser.machinePreviewOnlyOnHub.hint': 'Откройте сессию в мобильном или десктопном приложении либо в браузере на {hub}. Чтобы открыть предпросмотр здесь, укажите домен предпросмотра в разделе «Настройки → Машины» на хабе.',
+    'contextPanel.plugin.machineLinkRefused': 'Для расширения на другой машине OpenChamber открывает только общедоступные сайты.',
   },
 };

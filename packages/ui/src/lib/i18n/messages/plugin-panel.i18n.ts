@@ -877,5 +877,9 @@ export const pluginPanelI18n = {
     'chat.chatInput.toast.guestCommandUnavailable': '{name} не ответил.',
     'chat.chatInput.toast.guestUnavailableHere': 'Это расширение здесь недоступно. Откройте его в OpenChamber web или на десктопе.',
     'chat.chatInput.toast.guestNotOnPhone': '{name} не открывается на телефоне. Откройте его в OpenChamber web или на десктопе.',
+    'guestPage.unsaved.title': 'Уйти с несохранёнными изменениями?',
+    'guestPage.unsaved.description': 'В {name} есть несохранённые изменения. Если покинуть эту страницу, они будут потеряны.',
+    'guestPage.unsaved.stay': 'Остаться',
+    'guestPage.unsaved.leave': 'Уйти',
   },
 } as const;

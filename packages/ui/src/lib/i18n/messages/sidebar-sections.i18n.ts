@@ -1753,6 +1753,8 @@ export const sidebarSectionsI18n = {
     'sessions.sidebar.sections.needsProjects': 'Выберите проекты, которые он группирует',
     'sessions.sidebar.sections.addCondition': 'Добавить условие',
     'sessions.sidebar.sections.removeCondition': 'Удалить {name}',
+    'sessions.sidebar.sections.conditionNot': 'Не',
+    'sessions.sidebar.sections.excludeCondition': 'Исключить {name}',
     'sessions.sidebar.sections.chooseProjects': 'Выберите проекты',
     'sessions.sidebar.pinTo.label': 'Закрепить в',
     'sessions.sidebar.pinTo.newList': 'Новый список…',

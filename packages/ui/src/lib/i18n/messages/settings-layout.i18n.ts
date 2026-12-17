@@ -653,6 +653,7 @@ export const settingsLayoutI18n = {
     'settings.layout.chat.section.activity': 'Действия агента',
     'settings.layout.chat.section.reading': 'Чтение',
     'settings.layout.chat.section.formatting': 'Форматирование',
+    'settings.layout.chat.section.images': 'Изображения',
     'settings.layout.chat.section.sending': 'Отправка',
     'settings.layout.chat.section.draftsAndHistory': 'Черновики и история',
     'settings.layout.chat.section.agentSwitching': 'Переключение агента',
