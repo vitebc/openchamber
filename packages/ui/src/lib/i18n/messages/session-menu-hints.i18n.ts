@@ -663,5 +663,7 @@ export const sessionMenuHintsI18n = {
     'sessions.sidebar.session.menu.openInSidePanelTarget': 'Боковая панель',
     'sessions.sidebar.session.menu.openInMiniChatTarget': 'Окно мини-чата',
     'sessions.sidebar.session.menu.openInRunOverviewTarget': 'Обзор запуска',
+    'sessions.sidebar.session.menu.openInNewTabTarget': 'Новая вкладка',
+    'sessions.sidebar.session.menuHint.openInNewTab': 'Открыть этот чат в отдельной вкладке, которая остаётся открытой, когда вы выбираете другой чат.',
   },
 } as const;
