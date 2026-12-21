@@ -206,6 +206,7 @@ export const updateIdleI18n = {
   },
   ru: {
     'updateDialog.actions.installWhenIdle': 'Установить в простое',
+    'updateDialog.actions.installNow': 'Обновить сейчас',
     'updateDialog.actions.cancelIdleInstall': 'Отмена',
     'updateDialog.idle.waiting': 'Ждём завершения всех запущенных задач',
     'updateDialog.idle.countingOne': 'Установка через {seconds} секунду',

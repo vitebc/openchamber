@@ -102,4 +102,10 @@ export const sessionTitleModelSettingsI18n = {
     'settings.openchamber.defaults.titleModel.default': 'Predeterminado (elixe OpenCode)',
     'settings.openchamber.defaults.titleModel.renameOnly': 'Este OpenCode non le a configuración de OpenChamber, así que as sesións novas conservan o modelo de títulos que elixe OpenCode. A túa elección só se aplica a Renomear con IA.',
   },
+  ru: {
+    'settings.openchamber.defaults.titleModel.title': 'Модель для заголовков сессий',
+    'settings.openchamber.defaults.titleModel.description': 'Называет новые сессии и запускает «Переименовать с помощью ИИ». Если выбрано «По умолчанию», OpenCode выбирает модель для новых сессий, а «Переименовать с помощью ИИ» использует малую модель. Модель для заголовков, заданная в конфигурации OpenCode проекта, по-прежнему имеет приоритет для новых сессий в этом проекте.',
+    'settings.openchamber.defaults.titleModel.default': 'По умолчанию (выбирает OpenCode)',
+    'settings.openchamber.defaults.titleModel.renameOnly': 'Этот OpenCode не читает конфигурацию OpenChamber, поэтому новые сессии сохраняют модель для заголовков, которую выбирает OpenCode. Ваш выбор действует только для «Переименовать с помощью ИИ».',
+  },
 } as const;

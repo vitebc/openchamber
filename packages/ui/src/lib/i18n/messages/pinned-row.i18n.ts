@@ -186,4 +186,15 @@ export const pinnedRowI18n = {
     'chat.pinnedRow.unpinPlanFailed': 'Non se puido deixar de fixar o plan',
     'rightSidebar.contextNotesTodo.toast.noteMissing': 'Esta nota xa non existe',
   },
+  ru: {
+    'chat.pinnedRow.title': 'Закреплённые',
+    'chat.pinnedRow.count': 'Закреплено: {count}',
+    'chat.pinnedRow.revealAria': 'Перейти к сообщению: {label}',
+    'chat.pinnedRow.openNote': 'Открыть заметку',
+    'chat.pinnedRow.openNoteAria': 'Открыть заметку: {label}',
+    'chat.pinnedRow.unpinAria': 'Открепить: {label}',
+    'chat.pinnedRow.unpinNoteFailed': 'Не удалось открепить заметку',
+    'chat.pinnedRow.unpinPlanFailed': 'Не удалось открепить план',
+    'rightSidebar.contextNotesTodo.toast.noteMissing': 'Этой заметки больше нет',
+  },
 };

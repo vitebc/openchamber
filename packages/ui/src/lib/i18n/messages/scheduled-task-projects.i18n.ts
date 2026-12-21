@@ -85,4 +85,9 @@ export const scheduledTaskProjectsI18n = {
     'sessions.scheduledTasks.projects.other': '其他專案',
     'sessions.scheduledTasks.projects.taskCount': '任務：{count}',
   },
+  ru: {
+    'sessions.scheduledTasks.projects.withTasks': 'С задачами',
+    'sessions.scheduledTasks.projects.other': 'Другие проекты',
+    'sessions.scheduledTasks.projects.taskCount': 'Задач: {count}',
+  },
 };
