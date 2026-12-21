@@ -34,6 +34,8 @@ const keys = [
   'sessions.scheduledTasks.editor.target.noMatch',
   'sessions.scheduledTasks.editor.target.subagentOf',
   'sessions.scheduledTasks.editor.target.keepTyping',
+  'sessions.scheduledTasks.editor.chatsCatalogFailed',
+  'sessions.scheduledTasks.editor.projectRemoved',
   'sessions.scheduledTasks.dialog.loopFile.enableOnThisComputer',
   'sessions.scheduledTasks.dialog.loopFile.changedSinceEnabled',
 ] as const;

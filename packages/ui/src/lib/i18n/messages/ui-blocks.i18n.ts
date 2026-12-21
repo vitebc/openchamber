@@ -2,7 +2,6 @@
 export const uiBlocksI18n = {
   en: {
     'chat.uiBlock.strayQuote': 'A quote may end a string early or be missing: put a backslash before a quote inside a string, as in \\"',
-    'chat.uiBlock.danglingCall': 'A call is missing its closing parenthesis: while a ( stays open, the lines under it are read as more of its arguments, so add the matching ) where the call ends, as in root = Stack([note])',
     'chat.uiBlock.partial': 'Part of this block could not be drawn.',
     'chat.uiBlock.invalid': 'This block could not be drawn.',
     'chat.uiBlock.source': 'Source',
@@ -27,7 +26,6 @@ export const uiBlocksI18n = {
   },
   de: {
     'chat.uiBlock.strayQuote': 'Ein Anführungszeichen beendet womöglich eine Zeichenkette zu früh oder fehlt: Setze vor ein Anführungszeichen innerhalb einer Zeichenkette einen Backslash, also \\"',
-    'chat.uiBlock.danglingCall': 'Einem Aufruf fehlt die schließende Klammer: Solange ein ( offen ist, werden die Zeilen darunter als weitere Argumente gelesen. Setze die passende ) dort, wo der Aufruf endet, etwa root = Stack([note])',
     'chat.uiBlock.partial': 'Ein Teil dieses Blocks konnte nicht dargestellt werden.',
     'chat.uiBlock.invalid': 'Dieser Block konnte nicht dargestellt werden.',
     'chat.uiBlock.source': 'Quelltext',
@@ -52,7 +50,6 @@ export const uiBlocksI18n = {
   },
   fr: {
     'chat.uiBlock.strayQuote': 'Un guillemet termine peut-être une chaîne trop tôt ou il manque : ajoutez une barre oblique inverse devant un guillemet placé dans une chaîne, comme \\"',
-    'chat.uiBlock.danglingCall': 'Un appel manque sa parenthèse fermante : tant qu’une ( reste ouverte, les lignes qui suivent sont lues comme ses autres arguments. Ajoutez la ) correspondante là où l’appel se termine, comme root = Stack([note])',
     'chat.uiBlock.partial': 'Une partie de ce bloc n’a pas pu être affichée.',
     'chat.uiBlock.invalid': 'Impossible d’afficher ce bloc.',
     'chat.uiBlock.source': 'Code source',
@@ -77,7 +74,6 @@ export const uiBlocksI18n = {
   },
   nl: {
     'chat.uiBlock.strayQuote': 'Een aanhalingsteken sluit een tekenreeks mogelijk te vroeg af of ontbreekt: zet een backslash vóór een aanhalingsteken binnen een tekenreeks, zoals \\"',
-    'chat.uiBlock.danglingCall': 'Aan een aanroep ontbreekt het sluitende haakje: zolang een ( openstaat, worden de regels eronder gelezen als verdere argumenten. Zet de bijbehorende ) waar de aanroep eindigt, zoals root = Stack([note])',
     'chat.uiBlock.partial': 'Een deel van dit blok kon niet worden weergegeven.',
     'chat.uiBlock.invalid': 'Dit blok kon niet worden weergegeven.',
     'chat.uiBlock.source': 'Broncode',
@@ -102,7 +98,6 @@ export const uiBlocksI18n = {
   },
   'zh-CN': {
     'chat.uiBlock.strayQuote': '可能有引号提前结束了字符串，或缺少引号：请在字符串内的引号前加反斜杠，写成 \\"',
-    'chat.uiBlock.danglingCall': '调用缺少右括号：只要 ( 还未闭合，下面的各行都会被读成它的更多参数。请在调用结束处补上对应的 )，例如 root = Stack([note])',
     'chat.uiBlock.partial': '此区块的部分内容无法绘制。',
     'chat.uiBlock.invalid': '无法绘制此区块。',
     'chat.uiBlock.source': '源代码',
@@ -127,7 +122,6 @@ export const uiBlocksI18n = {
   },
   'zh-TW': {
     'chat.uiBlock.strayQuote': '可能有引號提前結束了字串，或缺少引號：請在字串內的引號前加反斜線，寫成 \\"',
-    'chat.uiBlock.danglingCall': '呼叫缺少右括號：只要 ( 還未閉合，下面的各行都會被讀成它的更多參數。請在呼叫結束處補上對應的 )，例如 root = Stack([note])',
     'chat.uiBlock.partial': '此區塊的部分內容無法繪製。',
     'chat.uiBlock.invalid': '無法繪製此區塊。',
     'chat.uiBlock.source': '原始碼',
@@ -152,7 +146,6 @@ export const uiBlocksI18n = {
   },
   uk: {
     'chat.uiBlock.strayQuote': 'Можливо, лапка завчасно завершує рядок або її бракує: поставте зворотну косу риску перед лапкою всередині рядка, ось так: \\"',
-    'chat.uiBlock.danglingCall': 'Виклику бракує завершної дужки: поки ( лишається відкритою, рядки під нею читаються як її додаткові аргументи. Додайте відповідну ) там, де виклик закінчується, наприклад root = Stack([note])',
     'chat.uiBlock.partial': 'Частину цього блоку не вдалося намалювати.',
     'chat.uiBlock.invalid': 'Не вдалося намалювати цей блок.',
     'chat.uiBlock.source': 'Код',
@@ -177,7 +170,6 @@ export const uiBlocksI18n = {
   },
   es: {
     'chat.uiBlock.strayQuote': 'Puede que una comilla termine una cadena antes de tiempo o que falte: pon una barra invertida antes de una comilla dentro de una cadena, así: \\"',
-    'chat.uiBlock.danglingCall': 'A una llamada le falta el paréntesis de cierre: mientras un ( siga abierto, las líneas siguientes se leen como más argumentos suyos. Añade el ) correspondiente donde termina la llamada, como root = Stack([note])',
     'chat.uiBlock.partial': 'No se pudo dibujar una parte de este bloque.',
     'chat.uiBlock.invalid': 'No se pudo dibujar este bloque.',
     'chat.uiBlock.source': 'Código fuente',
@@ -202,7 +194,6 @@ export const uiBlocksI18n = {
   },
   'pt-BR': {
     'chat.uiBlock.strayQuote': 'Uma aspa pode estar encerrando um texto cedo demais ou estar faltando: coloque uma barra invertida antes de uma aspa dentro do texto, assim: \\"',
-    'chat.uiBlock.danglingCall': 'A uma chamada falta o parêntese de fechamento: enquanto um ( segue aberto, as linhas abaixo são lidas como mais argumentos dela. Adicione o ) correspondente onde a chamada termina, como root = Stack([note])',
     'chat.uiBlock.partial': 'Não foi possível desenhar parte deste bloco.',
     'chat.uiBlock.invalid': 'Não foi possível desenhar este bloco.',
     'chat.uiBlock.source': 'Código-fonte',
@@ -227,7 +218,6 @@ export const uiBlocksI18n = {
   },
   ko: {
     'chat.uiBlock.strayQuote': '따옴표가 문자열을 너무 일찍 끝냈거나 빠졌을 수 있습니다. 문자열 안의 따옴표 앞에 백슬래시를 넣으세요. 예: \\"',
-    'chat.uiBlock.danglingCall': '호출에 닫는 괄호가 빠졌습니다: ( 가 열려 있는 동안에는 그 아래의 줄들이 계속 인수로 읽힙니다. 호출이 끝나는 곳에 짝이 맞는 ) 를 넣으세요. 예: root = Stack([note])',
     'chat.uiBlock.partial': '이 블록의 일부를 그릴 수 없습니다.',
     'chat.uiBlock.invalid': '이 블록을 그릴 수 없습니다.',
     'chat.uiBlock.source': '소스 코드',
@@ -252,7 +242,6 @@ export const uiBlocksI18n = {
   },
   pl: {
     'chat.uiBlock.strayQuote': 'Cudzysłów może zbyt wcześnie kończyć ciąg znaków albo go brakuje: wstaw ukośnik odwrotny przed cudzysłowem wewnątrz ciągu, na przykład \\"',
-    'chat.uiBlock.danglingCall': 'Wywołaniu brakuje nawiasu zamykającego: dopóki ( pozostaje otwarty, wiersze pod nim są czytane jako jego dalsze argumenty. Dodaj pasujący ) tam, gdzie kończy się wywołanie, np. root = Stack([note])',
     'chat.uiBlock.partial': 'Nie udało się narysować części tego bloku.',
     'chat.uiBlock.invalid': 'Nie udało się narysować tego bloku.',
     'chat.uiBlock.source': 'Kod źródłowy',
@@ -277,7 +266,6 @@ export const uiBlocksI18n = {
   },
   ja: {
     'chat.uiBlock.strayQuote': '引用符が文字列を途中で終わらせているか、不足している可能性があります。文字列内の引用符の前にバックスラッシュを付けてください。例: \\"',
-    'chat.uiBlock.danglingCall': '呼び出しに閉じ括弧がありません：( が開いたままだと、その下の行はさらに多くの引数として読み込まれます。呼び出しが終わる位置に対応する ) を追加してください。例: root = Stack([note])',
     'chat.uiBlock.partial': 'このブロックの一部を描画できませんでした。',
     'chat.uiBlock.invalid': 'このブロックを描画できませんでした。',
     'chat.uiBlock.source': 'ソースコード',
@@ -302,7 +290,6 @@ export const uiBlocksI18n = {
   },
   tr: {
     'chat.uiBlock.strayQuote': 'Bir tırnak işareti dizeyi erken bitiriyor veya eksik olabilir: dize içindeki tırnak işaretinin önüne ters eğik çizgi koyun, örneğin \\"',
-    'chat.uiBlock.danglingCall': 'Bir çağrının kapatma parantezi eksik: bir ( açık kaldığı sürece altındaki satırlar onun daha fazla bağımsız değişkeni olarak okunur. Çağrının bittiği yere eşleşen ) işaretini ekleyin, örneğin root = Stack([note])',
     'chat.uiBlock.partial': 'Bu bloğun bir kısmı çizilemedi.',
     'chat.uiBlock.invalid': 'Bu blok çizilemedi.',
     'chat.uiBlock.source': 'Kaynak kodu',
@@ -327,7 +314,6 @@ export const uiBlocksI18n = {
   },
   ar: {
     'chat.uiBlock.strayQuote': 'ربما تنهي علامة اقتباس النص مبكرًا أو أنها مفقودة: ضع شرطة مائلة عكسية قبل علامة الاقتباس داخل النص، هكذا: \u2066\\"\u2069',
-    'chat.uiBlock.danglingCall': 'ينقص النداءَ القوسُ الأيمن: ما دام ( مفتوحًا، تُقرأ الأسطر تحته مزيدًا من وسائطه. أضف ) المطابق حيث ينتهي النداء، كما في ⁦root = Stack([note])⁩',
     'chat.uiBlock.partial': 'تعذّر رسم جزء من هذه الكتلة.',
     'chat.uiBlock.invalid': 'تعذّر رسم هذه الكتلة.',
     'chat.uiBlock.source': 'الشيفرة المصدرية',
@@ -352,7 +338,6 @@ export const uiBlocksI18n = {
   },
   he: {
     'chat.uiBlock.strayQuote': 'ייתכן שמירכאה מסיימת מחרוזת מוקדם מדי או שהיא חסרה: הוסיפו לוכסן הפוך לפני מירכאה בתוך מחרוזת, כך: \u2066\\"\u2069',
-    'chat.uiBlock.danglingCall': 'חסרה לקריאה סוגריים סוגרות: כל עוד ( נשאר פתוח, השורות שמתחתיה נקראות כארגומנטים נוספים שלה. הוסיפו את ה-) התואם במקום שבו הקריאה מסתיימת, כמו ⁦root = Stack([note])⁩',
     'chat.uiBlock.partial': 'לא ניתן היה לצייר חלק מהבלוק הזה.',
     'chat.uiBlock.invalid': 'לא ניתן היה לצייר את הבלוק הזה.',
     'chat.uiBlock.source': 'קוד המקור',
@@ -377,7 +362,6 @@ export const uiBlocksI18n = {
   },
   it: {
     'chat.uiBlock.strayQuote': "Una virgoletta potrebbe chiudere una stringa troppo presto o mancare: metti una barra rovesciata prima di una virgoletta dentro una stringa, come in \\\"",
-    'chat.uiBlock.danglingCall': "A una chiamata manca la parentesi di chiusura: finché una ( resta aperta, le righe sotto vengono lette come altri suoi argomenti, quindi aggiungi la ) corrispondente dove la chiamata finisce, come in root = Stack([note])",
     'chat.uiBlock.partial': "Non è stato possibile disegnare parte di questo blocco.",
     'chat.uiBlock.invalid': "Non è stato possibile disegnare questo blocco.",
     'chat.uiBlock.source': "Sorgente",
@@ -402,7 +386,6 @@ export const uiBlocksI18n = {
   },
   gl: {
     "chat.uiBlock.strayQuote": "Pode que unhas comiñas rematen unha cadea antes de tempo ou que falten: pon unha barra invertida antes das comiñas dentro dunha cadea, así: \\\"",
-    "chat.uiBlock.danglingCall": "A unha chamada fáltalle a paréntese de peche: mentres unha ( siga aberta, as liñas seguintes lense como máis argumentos seus. Engade a ) correspondente onde remata a chamada, como root = Stack([note])",
     "chat.uiBlock.partial": "Non se puido debuxar unha parte deste bloque.",
     "chat.uiBlock.invalid": "Non se puido debuxar este bloque.",
     "chat.uiBlock.source": "Código fonte",
@@ -424,30 +407,5 @@ export const uiBlocksI18n = {
     "chat.uiBlock.chart.average": "Media",
     "chat.uiBlock.chart.total": "Total",
     "chat.uiBlock.unusedNames": "Definido pero nunca usado: {names}",
-  },
-  ru: {
-    'chat.uiBlock.strayQuote': 'Кавычка может закрыть строку раньше времени или отсутствовать: перед кавычкой внутри строки ставьте обратный слэш, как в \\"',
-    'chat.uiBlock.danglingCall': 'У вызова нет закрывающей скобки: пока ( остаётся открытой, строки под ней читаются как её дополнительные аргументы, поэтому добавьте соответствующую ) там, где вызов заканчивается, как в root = Stack([note])',
-    'chat.uiBlock.partial': 'Не удалось отрисовать часть этого блока.',
-    'chat.uiBlock.invalid': 'Не удалось отрисовать этот блок.',
-    'chat.uiBlock.source': 'Источник',
-    'chat.uiBlock.sent': 'Отправлено',
-    'chat.uiBlock.send': 'Отправить',
-    'chat.uiBlock.sendFailed': 'Не отправлено. Попробуйте ещё раз.',
-    'chat.uiBlock.chosenCount': 'Выбрано {count} из {total}',
-    'chat.uiBlock.sendChosen': 'Отправить выбранное',
-    'chat.uiBlock.note.add': 'Добавить комментарий',
-    'chat.uiBlock.note.placeholder': 'Что ещё учесть',
-    'chat.uiBlock.note.label': 'Комментарий',
-    'chat.uiBlock.change': 'Изменить',
-    'chat.uiBlock.note.addTo': 'Добавить комментарий к {question}',
-    'chat.uiBlock.note.on': 'Комментарий к {question}',
-    'chat.uiBlock.note.answerOnly': 'Ответить только комментарием',
-    'chat.uiBlock.progress.ofTotal': '{value} из {max}',
-    'chat.uiBlock.chart.changeSince': '{change} с {label}',
-    'chat.uiBlock.chart.largest': 'Наибольшее',
-    'chat.uiBlock.chart.average': 'Среднее',
-    'chat.uiBlock.chart.total': 'Итого',
-    'chat.uiBlock.unusedNames': 'Определено, но нигде не используется: {names}',
   },
 } as const;
