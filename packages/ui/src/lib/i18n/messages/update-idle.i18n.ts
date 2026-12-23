@@ -341,6 +341,7 @@ export const updateIdleI18n = {
     "settings.openchamber.about.toast.autoUpdateNotSaved": "Non se puido gardar a configuración das actualizacións automáticas.",
   },
   ru: {
+    'updateDialog.whatsNew': 'Что нового в {version}',
     'updateDialog.actions.installWhenIdle': 'Установить в простое',
     'updateDialog.actions.installNow': 'Обновить сейчас',
     'updateDialog.actions.cancelIdleInstall': 'Отмена',
@@ -349,7 +350,14 @@ export const updateIdleI18n = {
     'updateDialog.idle.counting': 'Установка через {seconds} секунд',
     'updateDialog.idle.reason.install-failed': 'Установка не завершилась. Загруженное обновление осталось на месте.',
     'settings.openchamber.about.field.autoUpdate': 'Автоматические обновления',
-    'settings.openchamber.about.field.autoUpdateDescription': 'Скачивает обновления в фоне и устанавливает их при выходе.',
+    'settings.openchamber.about.field.autoUpdateDescription': 'Скачивать обновления в фоне и устанавливать их при выходе, если фоновый сервер в простое.',
+    'updateDialog.ready': 'Готово к перезапуску',
+    'updateDialog.deferred': 'Установка отложена, потому что были активны сессии.',
+    'updateDialog.background': 'Продолжить в фоне',
+    'updateDialog.restartIn': 'Перезапуск через {time}',
+    'updateDialog.waiting': 'Ожидание простоя',
+    'updateDialog.restart': 'Перезапустить сейчас',
+    'updateDialog.cancelRestart': 'Отменить запланированный перезапуск',
     'settings.openchamber.about.toast.autoUpdateNotSaved': 'Не удалось сохранить настройку автоматических обновлений.',
   },
 } as const;

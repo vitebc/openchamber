@@ -135,4 +135,12 @@ export const workStatusLayoutI18n = {
     'chat.workStatus.breakdown.memoryCountPlural': '{count} 則記憶',
     'chat.workStatus.replyCacheShort': '快取 {value}',
   },
+  ru: {
+    'chat.workStatus.list.showMore': 'Показать ещё {count}',
+    'chat.workStatus.list.showLess': 'Показать меньше',
+    'chat.workStatus.list.earlier': 'Ранее: {count}',
+    'chat.workStatus.breakdown.memoryCountSingle': '{count} запись памяти',
+    'chat.workStatus.breakdown.memoryCountPlural': '{count} записей памяти',
+    'chat.workStatus.replyCacheShort': 'Кэш {value}',
+  },
 };
