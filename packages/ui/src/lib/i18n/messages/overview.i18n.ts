@@ -1341,6 +1341,7 @@ export const overviewI18n = {
     'overview.reason.conflict': 'конфликт мержа',
     'overview.reason.checks': 'проверки не прошли',
     'overview.reason.finished': 'завершена, не прочитано',
+    'overview.reason.waitingOnYou': 'похоже, ждёт вас',
     'overview.reviews.summary': 'PR ждут вашего ревью: {count}',
     'overview.activity.running': 'работает',
     'overview.activity.subagent': 'субагент',
@@ -1382,5 +1383,7 @@ export const overviewI18n = {
     'overview.toast.inUse': '{name} открыт в приложении, поэтому его не тронули',
     'overview.toast.unknown': 'Не удалось проверить, работает ли агент в {name}, поэтому его не тронули',
     'overview.toast.removeFailed': 'Не удалось убрать {name}',
+    'overview.row.questions': 'Вопросов: {count}',
+    'overview.toast.answerGone': 'На него уже ответили или его больше нет',
   },
 } as const;

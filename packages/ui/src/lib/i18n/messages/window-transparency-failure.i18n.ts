@@ -67,4 +67,8 @@ export const windowTransparencyFailureI18n = {
     'windowTransparencyFailure.title': "שקיפות החלון כובתה",
     'windowTransparencyFailure.description': "בפעם הקודמת OpenChamber לא נפתח כשהיא הייתה פעילה. אפשר להפעיל אותה שוב בהגדרות, מראה.",
   },
+  ru: {
+    'windowTransparencyFailure.title': 'Прозрачность окна отключена',
+    'windowTransparencyFailure.description': 'В прошлый раз OpenChamber не открылся, когда прозрачность была включена. Включить её снова можно в разделе «Настройки → Внешний вид».',
+  },
 };

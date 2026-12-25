@@ -1581,6 +1581,7 @@ export const agentStatusI18n = {
     'chat.agentStatus.image': 'генерирует изображение',
     'chat.agentStatus.secret': 'запрашивает секрет',
     'chat.agentStatus.secretRun': 'выполняет команду с секретами',
+    'chat.agentStatus.secretList': 'проверяет сохранённые секреты',
     'chat.agentStatus.retry': 'Повторная попытка',
     'chat.agentStatus.retry.in': 'Повторная попытка через {time}',
     'chat.agentStatus.retry.attempt': 'Повторная попытка (попытка {attempt})',

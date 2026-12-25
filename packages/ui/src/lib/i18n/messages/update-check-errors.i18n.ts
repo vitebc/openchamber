@@ -123,5 +123,7 @@ export const updateCheckErrorsI18n = {
     'updateDialog.error.checkServerError': 'GitHub не прислал файлы обновления (HTTP {status}). Проблема на стороне GitHub; проверьте ещё раз через несколько минут.',
     'updateDialog.error.checkOffline': 'Не удалось связаться с GitHub, чтобы проверить обновления. Проверьте подключение к интернету и попробуйте ещё раз.',
     'updateDialog.error.checkFailed': 'Не удалось проверить обновления: {detail}',
+    'updateDialog.error.checkRegistry': 'Не удалось прочитать последнюю версию из реестра npm: {detail}',
+    'updateDialog.error.checkInvalidAnswer': 'Сервер не вернул корректный результат проверки обновлений.',
   },
 } as const;

@@ -375,6 +375,8 @@ export const updateIdleI18n = {
     "settings.openchamber.about.toast.autoUpdateNotSaved": "Non se puido gardar a configuración das actualizacións automáticas.",
   },
   ru: {
+    'updateDialog.error.missingConfig': 'В этой сборке нет файла app-update.yml. Чтобы включить обновления, пересоберите или переустановите OpenChamber.',
+    'updateDialog.error.download': 'Не удалось скачать обновление.',
     'updateDialog.whatsNew': 'Что нового в {version}',
     'updateDialog.actions.installWhenIdle': 'Установить в простое',
     'updateDialog.actions.installNow': 'Обновить сейчас',
